@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Name": "Hammer",
+    "Quantity": 10,
+    "DateAdded": "2025-08-11T14:15:44.6610276+00:00"
+  },
+  {
+    "Id": 2,
+    "Name": "Screws Pack",
+    "Quantity": 200,
+    "DateAdded": "2025-08-11T14:15:44.664483+00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "Paint (1L)",
+    "Quantity": 15,
+    "DateAdded": "2025-08-11T14:15:44.6644875+00:00"
+  }
+]

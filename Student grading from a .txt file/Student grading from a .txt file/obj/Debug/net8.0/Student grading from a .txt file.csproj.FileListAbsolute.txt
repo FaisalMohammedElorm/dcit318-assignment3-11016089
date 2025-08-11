@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\bin\Debug\net8.0\Student grading from a .txt file.exe
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\bin\Debug\net8.0\Student grading from a .txt file.deps.json
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\bin\Debug\net8.0\Student grading from a .txt file.runtimeconfig.json
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\bin\Debug\net8.0\Student grading from a .txt file.dll
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\bin\Debug\net8.0\Student grading from a .txt file.pdb
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.AssemblyInfo.cs
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.dll
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\refint\Student grading from a .txt file.dll
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.pdb
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\Student grading from a .txt file.genruntimeconfig.cache
+C:\Users\Hp\Desktop\318 - 3\Student grading from a .txt file\Student grading from a .txt file\obj\Debug\net8.0\ref\Student grading from a .txt file.dll

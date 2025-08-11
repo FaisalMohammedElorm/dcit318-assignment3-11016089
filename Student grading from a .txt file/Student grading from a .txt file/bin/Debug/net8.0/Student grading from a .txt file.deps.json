@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Student grading from a .txt file/1.0.0": {
+        "runtime": {
+          "Student grading from a .txt file.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Student grading from a .txt file/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

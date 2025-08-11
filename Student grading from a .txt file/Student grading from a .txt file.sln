@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student grading from a .txt file", "Student grading from a .txt file\Student grading from a .txt file.csproj", "{DCFD70A0-6111-4336-B1C5-E9221DF31D64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCFD70A0-6111-4336-B1C5-E9221DF31D64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCFD70A0-6111-4336-B1C5-E9221DF31D64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCFD70A0-6111-4336-B1C5-E9221DF31D64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCFD70A0-6111-4336-B1C5-E9221DF31D64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2260E591-17EA-4CB4-B4B4-9B0F042F7131}
+	EndGlobalSection
+EndGlobal
